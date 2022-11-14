@@ -1,3 +1,3 @@
 # All Permissions
 
-- Not yet available_
+- _Not yet available_
