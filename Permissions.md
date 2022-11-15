@@ -21,3 +21,4 @@
 - SpawnSetupGuiCommand: jdessentials.spawnsetupgui
 - GamemodeCommand: jdessentials.gamemode
 - GamemodeOthersCommand: jdessentials.gamemode.others
+- JDHelpMenuCommand: jdessentials.jdhelp - coming soon...
