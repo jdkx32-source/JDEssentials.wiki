@@ -1,3 +1,23 @@
 # All Permissions
 
-- _Not yet available_
+- DayCommand: jdessentials.day
+- NightCommand: jdessentials.night
+- SunCommand: jdessentials.sun
+- RainCommand: jdessentials.rain
+- ClearCommand: jdessentials.clear
+- ClearOthersCommand: jdessentials.clear.others
+- HealCommand: jdessentials.heal
+- HealOthersCommand: jdessentials.heal.others
+- FeedCommand: jdessentials.feed
+- FeedOthersCommand: jdessentials.feed.others
+- KillCommand: jdessentials.kill
+- KillOthersCommand: jdessentials.kill.others
+- ReloadAllConfigs: jdessentials.reloadallconfigs
+- TPCommand: jdessentials.tp
+- TPHereCommand: jdessentials.tphere
+- VanishCommand: jdessentials.vanish
+- FlyCommand: jdessentials.fly
+- FlyOthersCommand: jdessentials.fly.others
+- SpawnSetupGuiCommand: jdessentials.spawnsetupgui
+- GamemodeCommand: jdessentials.gamemode
+- GamemodeOthersCommand: jdessentials.gamemode.others
