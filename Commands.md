@@ -38,6 +38,14 @@ _**Here you can find all commands with explanation that currently exist in JDEss
 
 > /jdhelp - **This will open the Help Menu which will help you with the setup.**
 
+> /warp - **Teleport to a set warp.**
+
+> /warps - **Display all warps.**
+
+> /setwarp - **Set a warp.**
+
+> /deletewarp - **Delete a warp.**
+
 ## _**Aliases**_
 
 * /gamemode: [/gm]
