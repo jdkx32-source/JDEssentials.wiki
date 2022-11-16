@@ -36,7 +36,7 @@ _**Here you can find all commands with explanation that currently exist in JDEss
 
 > /vanish - **With this you will become invisible.**
 
-> /jdhelp - **This will open the Help Menu which will help you with the setup.** coming soon...
+> /jdhelp - **This will open the Help Menu which will help you with the setup.**
 
 ## _**Aliases**_
 
