@@ -22,3 +22,5 @@
 - GamemodeCommand: `jdessentials.gamemode`
 - GamemodeOthersCommand: `jdessentials.gamemode.others`
 - JDHelpMenuCommand: `jdessentials.jdhelp`
+- SetWarpCommand: `jdessentials.setwarp`
+- DeleteWarpCommand: `jdessentials.deletewarp`
