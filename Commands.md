@@ -46,8 +46,11 @@ _**Here you can find all commands with explanation that currently exist in JDEss
 
 > /deletewarp `warp` - **Delete a warp.**
 
+> /seeinventory `player` - **Interact with a player's inventory.**
+
 ## _**Aliases**_
 
 * /gamemode: [/gm]
 * /clearchat: [/chatclear, /cc]
 * /vanish: [/v, /invisible]
+* /seeinventory: [/seeinv, /inv]
