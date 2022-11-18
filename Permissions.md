@@ -24,3 +24,4 @@
 - JDHelpMenuCommand: `jdessentials.jdhelp`
 - SetWarpCommand: `jdessentials.setwarp`
 - DeleteWarpCommand: `jdessentials.deletewarp`
+- SeeInventoryCommand: `jdessentials.seeinventory`
